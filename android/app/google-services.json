@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "38287201063",
+    "project_id": "nutri-ee8a6",
+    "storage_bucket": "nutri-ee8a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38287201063:android:481d5e19a2866c3b768f02",
+        "android_client_info": {
+          "package_name": "com.example.nutri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOx_yFuHbJ8MCygUOLbc9dYjq66bgJHVU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38287201063:android:2600e9627f07a7d6768f02",
+        "android_client_info": {
+          "package_name": "com.example.nutrivision"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOx_yFuHbJ8MCygUOLbc9dYjq66bgJHVU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,172 @@
+{
+  "dietPlans": {
+    "veg": {
+      "week1": {
+        "description": "Vegetarian diet for Week 1",
+        "plan": {
+          "Monday": {
+            "breakfast": "Oats with fruits and nuts",
+            "lunch": "Vegetable khichdi with curd",
+            "dinner": "Dal + Roti + Salad",
+            "nutrition": {
+              "calories": 350,
+              "protein": 13,
+              "carbs": 45,
+              "fat": 5
+            }
+          },
+          "Tuesday": {
+            "breakfast": "Upma with coconut chutney",
+            "lunch": "Paneer curry with brown rice",
+            "dinner": "Vegetable sandwich with juice",
+            "nutrition": {
+              "calories": 380,
+              "protein": 14,
+              "carbs": 40,
+              "fat": 6
+            }
+          },
+          "Wednesday": {
+            "breakfast": "Oats with fruits and nuts",
+            "lunch": "Vegetable khichdi with curd",
+            "dinner": "Chole + Rice + Salad",
+            "nutrition": {
+              "calories": 380,
+              "protein": 14,
+              "carbs": 45,
+              "fat": 6
+            }
+          },
+          "Thursday": {
+            "breakfast": "Upma with coconut chutney",
+            "lunch": "Dal + Roti + Salad",
+            "dinner": "Vegetable sandwich with juice",
+            "nutrition": {
+              "calories": 350,
+              "protein": 12,
+              "carbs": 42,
+              "fat": 5
+            }
+          },
+          "Friday": {
+            "breakfast": "Oats with fruits and nuts",
+            "lunch": "Paneer curry with brown rice",
+            "dinner": "Chole + Rice + Salad",
+            "nutrition": {
+              "calories": 380,
+              "protein": 14,
+              "carbs": 45,
+              "fat": 6
+            }
+          },
+          "Saturday": {
+            "breakfast": "Upma with coconut chutney",
+            "lunch": "Vegetable sandwich with juice",
+            "dinner": "Dal + Roti + Salad",
+            "nutrition": {
+              "calories": 340,
+              "protein": 12,
+              "carbs": 40,
+              "fat": 5
+            }
+          },
+          "Sunday": {
+            "breakfast": "Oats with fruits and nuts",
+            "lunch": "Chole + Rice + Salad",
+            "dinner": "Vegetable khichdi with curd",
+            "nutrition": {
+              "calories": 380,
+              "protein": 14,
+              "carbs": 45,
+              "fat": 6
+            }
+          }
+        }
+      }
+    },
+    "nonveg": {
+      "week1": {
+        "description": "Non-Vegetarian diet for Week 1",
+        "plan": {
+          "Monday": {
+            "breakfast": "Boiled eggs + toast + milk",
+            "lunch": "Chicken curry with brown rice",
+            "dinner": "Vegetable soup or light salad",
+            "nutrition": {
+              "calories": 350,
+              "protein": 18,
+              "carbs": 30,
+              "fat": 10
+            }
+          },
+          "Tuesday": {
+            "breakfast": "Omelet + milk",
+            "lunch": "Chicken curry with brown rice",
+            "dinner": "Vegetable soup",
+            "nutrition": {
+              "calories": 450,
+              "protein": 25,
+              "carbs": 40,
+              "fat": 12
+            }
+          },
+          "Wednesday": {
+            "breakfast": "Boiled eggs + toast",
+            "lunch": "Fish curry with chapati and salad",
+            "dinner": "Light vegetable soup",
+            "nutrition": {
+              "calories": 420,
+              "protein": 22,
+              "carbs": 35,
+              "fat": 10
+            }
+          },
+          "Thursday": {
+            "breakfast": "Omelet + vegetable soup",
+            "lunch": "Grilled chicken sandwich",
+            "dinner": "Salad or light soup",
+            "nutrition": {
+              "calories": 320,
+              "protein": 20,
+              "carbs": 25,
+              "fat": 8
+            }
+          },
+          "Friday": {
+            "breakfast": "Boiled eggs + toast",
+            "lunch": "Grilled chicken sandwich",
+            "dinner": "Vegetable soup",
+            "nutrition": {
+              "calories": 380,
+              "protein": 24,
+              "carbs": 30,
+              "fat": 9
+            }
+          },
+          "Saturday": {
+            "breakfast": "Egg curry + rice",
+            "lunch": "Grilled chicken sandwich",
+            "dinner": "Salad or light soup",
+            "nutrition": {
+              "calories": 400,
+              "protein": 22,
+              "carbs": 38,
+              "fat": 10
+            }
+          },
+          "Sunday": {
+            "breakfast": "Boiled eggs + toast",
+            "lunch": "Chicken biryani + curd",
+            "dinner": "Vegetable soup",
+            "nutrition": {
+              "calories": 500,
+              "protein": 26,
+              "carbs": 55,
+              "fat": 14
+            }
+          }
+        }
+      }
+    }
+  }
+}

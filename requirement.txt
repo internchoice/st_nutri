@@ -1,0 +1,7 @@
+| Step | Command / Action                                      | Description      |
+| ---- | ----------------------------------------------------- | ---------------- |
+| 1    | `git clone https://github.com/internchoice/nutri.git` | Clone project    |
+| 2    | `cd nutri`                                            | Open folder      |
+| 3    | `flutter pub get`                                     | Get dependencies |
+| 4    | Firebase setup                                        | Add configs      |
+| 5    | `flutter run`                                         | Launch app       |
